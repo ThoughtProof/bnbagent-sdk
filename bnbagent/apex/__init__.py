@@ -12,6 +12,7 @@ from .client import (
 )
 from .constants import get_apex_config
 from .evaluator_client import APEXEvaluatorClient, AssertionInfo
+from .evaluators.thoughtproof import ThoughtProofEvaluatorClient, ThoughtProofAPIResponse
 from .module import APEXModule, create_module
 from .negotiation import (
     NegotiationHandler,
@@ -54,4 +55,6 @@ __all__ = [
     "get_apex_config",
     "APEXModule",
     "create_module",
+    "ThoughtProofEvaluatorClient",
+    "ThoughtProofAPIResponse",
 ]
